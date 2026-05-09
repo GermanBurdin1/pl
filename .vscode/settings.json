@@ -1,4 +1,5 @@
 {
 		"editor.fontSize": 18,
-		"vsicons.presets.angular": true
+		"vsicons.presets.angular": true,
+		"eslint.enable": false
 }
